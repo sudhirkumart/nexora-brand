@@ -1,0 +1,16 @@
+{
+  "name": "@nexora/brand",
+  "version": "1.0.0",
+  "description": "Nexora shared brand tokens — colors, chart palette, and theme constants",
+  "main": "index.ts",
+  "types": "index.ts",
+  "files": [
+    "index.ts"
+  ],
+  "keywords": ["nexora", "brand", "design-tokens", "theme"],
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sudhirkumart/nexora-brand"
+  }
+}
